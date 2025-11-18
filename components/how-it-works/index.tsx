@@ -68,8 +68,9 @@ export const HowItWorks = () => {
         <SectionHeading className="mt-4">Integrates easily</SectionHeading>
 
         <SubHeading as="p" className="mx-auto mt-6 max-w-lg">
-          We empower developers and technical teams to create, simulate, and
-          manage AI-driven workflows visually
+          CodeModo plugs into Continue.dev, MCP servers, and E2B sandboxes so
+          your agents can write TypeScript that calls tools, LSP, and git like
+          any other program—without schema bloat.
         </SubHeading>
         {/* Desktop Tabs */}
         <div className="border-divide divide-divide mt-16 hidden w-full grid-cols-2 divide-x border-t lg:grid">

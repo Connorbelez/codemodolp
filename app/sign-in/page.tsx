@@ -4,9 +4,9 @@ import { SignIn } from "@/components/sign-in";
 import { getSEOTags } from "@/lib/seo";
 
 export const metadata = getSEOTags({
-  title: "Sign In | Nodus",
+  title: "Sign In | CodeModo",
   description:
-    "Sign in to Nodus and start building your own autonomous agents today.",
+    "Sign in to CodeModo to manage your workspace, configuration, and token-efficient agent workflows.",
 });
 
 export default function SignupPage() {

@@ -22,8 +22,10 @@ export const Security = () => {
             Scale securely with confidence
           </SectionHeading>
           <SubHeading as="p" className="mt-4 text-left">
-            Our AI assistant is designed with enterprise-grade security
-            practices and compliant with global data protection standards.
+            CodeModo runs your agents’ TypeScript inside isolated E2B
+            Firecracker microVMs with no network or filesystem escape, so you
+            can connect MCP servers, repos, and internal tools while keeping
+            security and compliance front and center.
           </SubHeading>
           <Button
             className="mt-4 mb-8 inline-block w-full md:w-auto"

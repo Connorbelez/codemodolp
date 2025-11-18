@@ -171,7 +171,7 @@ No schema in prompt. No round-trips for loops. Full type safety and autocomplete
 
 ## Resources
 
-- Repository: https://github.com/Connorbelez/CodeModo
+- Repository: https://github.com/Connorbelez/CodeMode
 - Continue.dev: https://continue.dev
 - MCP Servers: https://github.com/modelcontextprotocol/servers
 - E2B: https://e2b.dev

@@ -55,12 +55,18 @@ export const FAQs = () => {
       </SectionHeading>
 
       <SubHeading as="p" className="mx-auto mt-6 max-w-lg px-2">
-        Find all your doubts and questions in one place. Still couldn't find
-        what you're looking for?
+        Find answers about CodeModo, token savings, MCP integration, LSP, and
+        security in one place. Still can't find what you're looking for?
       </SubHeading>
       <div className="mt-8 mb-12 flex w-full flex-col justify-center gap-4 px-4 sm:flex-row">
-        <Button variant="primary" className="w-full sm:w-auto">
-          Read Docs
+        <Button
+          variant="primary"
+          className="w-full sm:w-auto"
+          as="a"
+          href="https://github.com/Connorbelez/CodeModo"
+          target="_blank"
+        >
+          View GitHub
         </Button>
         <Button
           as="a"

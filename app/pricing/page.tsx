@@ -7,9 +7,9 @@ import { PricingTable } from "@/components/pricing-table";
 import { getSEOTags } from "@/lib/seo";
 
 export const metadata = getSEOTags({
-  title: "Pricing - Notus | Aceternity UI Pro Template",
+  title: "Pricing - CodeModo | Open-Source Code Execution for Agents",
   description:
-    "Notus is a platform for building agentic workflows. It allows you to design, simulate, and launch autonomous agents visually and intuitively.",
+    "Choose a CodeModo plan that fits your team. Start free with the open-source Continue.dev fork, then scale to production workflows with real TypeScript execution, LSP, and git worktree orchestration that cut token usage by up to 98%.",
 });
 
 export default function PricingPage() {

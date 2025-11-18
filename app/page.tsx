@@ -14,6 +14,8 @@ import { UseCases } from "@/components/use-cases";
 
 import { getSEOTags } from "@/lib/seo";
 
+export const dynamic = "force-static";
+
 export const metadata = getSEOTags();
 
 export default function Home() {

@@ -17,9 +17,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = getSEOTags({
-  title: "About Us - Notus | Aceternity UI Pro Template",
+  title: "About CodeModo - Open-Source Code Execution Mode for Continue.dev",
   description:
-    "We're Building the Future of Agent-Driven Development. Founded by engineers and AI researchers, Notus was born out of a simple frustration: building intelligent systems still required too much manual orchestration. We set out to change that by creating a tool that lets teams design, simulate, and launch autonomous agents visually and intuitively.",
+    "CodeModo is a production-ready, open-source fork of Continue.dev that replaces brittle JSON tool calling with real TypeScript execution, built-in LSP, and git worktree orchestration so agents can ship serious code with 75–98% fewer tokens.",
 });
 
 export default function AboutPage() {
@@ -31,19 +31,20 @@ export default function AboutPage() {
           <div className="flex flex-col items-start justify-start">
             <Badge text="About Us" />
             <Heading className="mt-4 text-left">
-              We're Building the Future of Agent-Driven Development
+              We’re Building the Future of Code-First AI Agents
             </Heading>
             <SubHeading className="mt-6 mr-auto text-left">
-              Founded by engineers and AI researchers, Notus was born out of a
-              simple frustration: building intelligent systems still required
-              too much manual orchestration. We set out to change that by
-              creating a tool that lets teams design, simulate, and launch
-              autonomous agents visually and intuitively.
+              CodeModo was created by engineers who were tired of watching agents
+              hallucinate JSON, burn millions of tokens on schemas, and stall on
+              anything more complex than a single tool call. Instead of asking
+              the model to describe what it might do, we let it write and execute
+              real TypeScript in a secure sandbox—calling MCP servers, LSP, and
+              git just like any other program.
               <br /> <br />
-              Today, Notus powers next-gen workflows for startups, dev teams,
-              and AI-first platforms across the globe. Whether you're automating
-              internal ops, scaling customer support, or building complex
-              multi-agent systems.
+              Today, CodeModo extends Continue.dev with code execution mode, LSP
+              integration, and git worktree orchestration so engineering teams
+              can run multi-step, parallel workflows reliably while cutting
+              token usage by 75–98%.
             </SubHeading>
           </div>
           <div className="border-divide rounded-3xl border p-2">
@@ -98,11 +99,13 @@ export default function AboutPage() {
           <div className="flex flex-col items-start justify-start">
             <Badge text="Journey and Values" />
             <SectionHeading className="mt-4 text-left">
-              Helping Engineering Teams Focus on Important Things
+              Helping Engineering Teams Ship More with Fewer Tokens
             </SectionHeading>
             <SubHeading className="mt-6 mr-auto text-left">
-              We empower developers and technical teams to create, simulate, and
-              manage AI-driven workflows visually
+              We believe AI coding agents should feel like real engineers on your
+              team: they should write code, run it, iterate, and use tools
+              programmatically instead of spamming the context window with JSON.
+              CodeModo is our open-source bet on that future.
             </SubHeading>
             <div className="divide-divide mt-8 grid grid-cols-3 gap-6">
               <MetricBlock value="1.2M+" label="Workflows created" />
@@ -117,11 +120,13 @@ export default function AboutPage() {
       <Container className="border-divide flex flex-col items-center border-x py-16">
         <Badge text="Our Team" />
         <SectionHeading className="mt-4">
-          Team of Industry Leaders
+          Team of Builders Standing on Giants’ Shoulders
         </SectionHeading>
         <SubHeading className="mx-auto mt-6 max-w-lg px-4">
-          We empower developers and technical teams to create, simulate, and
-          manage AI-driven workflows visually
+          CodeModo stands on the shoulders of Continue.dev, MCP servers, E2B
+          sandboxes, and the broader open-source community. Our focus is to make
+          those pieces work together so agents can execute real code safely at
+          scale.
         </SubHeading>
         <div className="mt-12 grid w-full grid-cols-1 gap-6 px-4 md:grid-cols-2 md:px-8 lg:grid-cols-3">
           {founders.map((founder) => (

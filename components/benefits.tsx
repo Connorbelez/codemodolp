@@ -70,8 +70,9 @@ export const Benefits = () => {
         </SectionHeading>
 
         <SubHeading as="p" className="mx-auto mt-6 max-w-lg">
-          We empower developers and technical teams to create, simulate, and
-          manage AI-driven workflows visually
+          CodeModo lets your agents write and execute real TypeScript using your
+          existing MCP servers, cutting schema bloat while keeping workflows
+          fully programmable and composable.
         </SubHeading>
       </div>
       <div className="mt-20 grid grid-cols-1 gap-4 md:grid-cols-3">

@@ -22,9 +22,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = getSEOTags({
-  title: "Careers - Aceternity",
+  title: "Careers at CodeModo",
   description:
-    "We're Building the Future of Agent-Driven Development. Founded by engineers and AI researchers, Notus was born out of a simple frustration: building intelligent systems still required too much manual orchestration. We set out to change that by creating a tool that lets teams design, simulate, and launch autonomous agents visually and intuitively.",
+    "Join the team building CodeModo, an open-source, production-ready fork of Continue.dev that gives AI coding agents real TypeScript execution, LSP, and git worktree orchestration.",
 });
 
 export default function CareersPage() {
@@ -105,13 +105,12 @@ export default function CareersPage() {
           <div className="flex flex-col items-start justify-start px-4 py-10 md:px-8 md:py-32">
             <Badge text="Careers" />
             <SectionHeading className="mt-4 text-left">
-              Let's Change How Modern <br />
-              Enterprise Teams Function
+              Help Redefine How Agents Write and Run Code
             </SectionHeading>
             <SubHeading className="mt-6 mr-auto max-w-md text-left">
-              Building a generational company requires exceptional, hard-working
-              people. We are tackling the complexities of commerce
-              infrastructure that no one else has dared to.
+              We’re building the infrastructure that lets AI coding agents
+              execute real TypeScript safely at scale. If you care about tools,
+              performance, and developer experience, you’ll feel at home here.
             </SubHeading>
             <Button className="mt-4">View Roles</Button>
 
@@ -256,7 +255,7 @@ export default function CareersPage() {
       <Container className="border-divide flex flex-col items-center border-x border-b py-16 pb-20">
         <Badge text="Goals" />
         <SectionHeading className="mt-4 px-4 text-center">
-          Why Work at Nodus?
+          Why Work on CodeModo?
         </SectionHeading>
         <div className="mt-12 grid grid-cols-1 gap-10 px-4 md:grid-cols-2 md:px-8 lg:grid-cols-3">
           {why.map((useCase, index) => (

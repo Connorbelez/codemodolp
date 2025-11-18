@@ -13,17 +13,18 @@ import Link from "next/link";
 export const Hero = () => {
   return (
     <Container className="border-divide flex flex-col items-center justify-center border-x px-4 pt-10 pb-10 md:pt-32 md:pb-20">
-      <Badge text="Use all your MCPs without context rot." />
+      <Badge text="Open-source Continue.dev fork for MCP-powered agents." />
       <Heading className="mt-4">
-        Keep your tools, keep your tokens, <br /> execute real {" "}
-        <span className="text-brand">TypeScript</span>
+        CodeModo for AI coding agents: <br />
+        execute real <span className="text-brand">TypeScript</span>, not JSON
       </Heading>
 
       <SubHeading className="mx-auto mt-6 max-w-2xl">
-        Traditional tool calling pollutes prompts with schemas and forces
-        one-call-per-roundtrip. CodeModo fixes both: use all your MCP servers
-        without context bloat, write real TypeScript with loops and state, and
-        get 75–98% token reduction. Faster, cheaper, more powerful.
+        CodeModo is a production-ready, open-source fork of Continue.dev that
+        replaces traditional JSON tool calling with real TypeScript execution in
+        secure sandboxes. Use all your MCP servers without context bloat, write
+        loops and state like normal code, and get 75–98% token reduction for
+        complex engineering workflows.
       </SubHeading>
 
       <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

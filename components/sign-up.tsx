@@ -24,8 +24,8 @@ export const SignUp = () => {
             Create an account
           </Heading>
           <SubHeading as="p" className="mt-4 max-w-xl text-left">
-            We empower developers and technical teams to create, simulate, and
-            manage AI-driven workflows visually
+            Create your CodeModo account and start executing real TypeScript in
+            secure sandboxes with your existing MCP servers and tools.
           </SubHeading>
           <form className="mt-6 flex flex-col gap-8">
             <div className="h-full w-full rounded-2xl">

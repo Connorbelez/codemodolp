@@ -1,13 +1,12 @@
 import { Contact } from "@/components/contact";
 import { DivideX } from "@/components/divide";
-import { SignUp } from "@/components/sign-up";
 
 import { getSEOTags } from "@/lib/seo";
 
 export const metadata = getSEOTags({
-  title: "Sign Up | Nodus",
+  title: "Contact | CodeModo",
   description:
-    "Sign up for Nodus and start building your own autonomous agents today.",
+    "Reach out to the CodeModo team about using the open-source Continue.dev fork, integrating MCP servers, or running large-scale agent workflows.",
 });
 
 export default function SignupPage() {

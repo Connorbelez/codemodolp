@@ -72,7 +72,7 @@ export const HeroImage = () => {
         >
           <Image
             src="/dashboard@3x.png"
-            alt="Hero Image"
+            alt="CodeModo dashboard showing AI coding agent workflows executing real TypeScript"
             className="w-full"
             priority
             width={1000}

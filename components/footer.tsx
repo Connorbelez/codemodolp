@@ -84,9 +84,9 @@ export const Footer = () => {
         <div className="mb-6 sm:col-span-2 md:col-span-4 lg:col-span-3">
           <Logo />
           <SubHeading as="p" className="mt-4 max-w-lg text-left">
-            Manage and simulate agentic workflows
+            Execute real TypeScript in secure sandboxes instead of verbose JSON tool calls.
           </SubHeading>
-          <Button className="mt-4 mb-8 lg:mb-0">Start building</Button>
+          <Button className="mt-4 mb-8 lg:mb-0">Start building with CodeModo</Button>
         </div>
         <div className="col-span-1 mb-4 flex flex-col gap-2 md:col-span-1 md:mb-0">
           <p className="text-sm font-medium text-gray-600">Product</p>
@@ -146,7 +146,7 @@ export const Footer = () => {
       </div>
       <div className="my-4 flex flex-col items-center justify-between px-4 pt-8 md:flex-row">
         <p className="text-footer-link text-sm">
-          © 2024 Notus Aceternity Fight Club. All rights reserved.
+          © 2025 CodeModo. Built on Continue.dev and the MCP ecosystem.
         </p>
         <div className="mt-4 flex items-center gap-4 md:mt-0">
           <Link

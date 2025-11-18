@@ -31,7 +31,7 @@ export const Pricing = () => {
       <Container className="border-divide flex flex-col items-center justify-center border-x pt-10 pb-10">
         <Badge text="Pricing" />
         <SectionHeading className="mt-4">
-          Simple and Feasible Pricing
+          Simple, Transparent Pricing for Serious Agent Workflows
         </SectionHeading>
         <div className="relative mt-8 flex items-center gap-4 rounded-xl bg-gray-50 p-2 dark:bg-neutral-800">
           <Scale className="opacity-50" />

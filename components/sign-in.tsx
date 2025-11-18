@@ -24,8 +24,8 @@ export const SignIn = () => {
             Welcome back!
           </Heading>
           <SubHeading as="p" className="mt-4 max-w-xl text-left">
-            We empower developers and technical teams to create, simulate, and
-            manage AI-driven workflows visually
+            Sign in to manage your CodeModo setup, token-efficient workflows,
+            and integrations with Continue.dev and your MCP servers.
           </SubHeading>
           <form className="mt-6 flex flex-col gap-8">
             <div className="h-full w-full rounded-2xl">

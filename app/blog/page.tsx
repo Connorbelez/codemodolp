@@ -10,9 +10,9 @@ import { CTA } from "@/components/cta";
 import { DivideX } from "@/components/divide";
 
 export const metadata: Metadata = {
-  title: "All blogs | Minimal Portfolio Website Template - Aceternity UI Pro",
+  title: "CodeModo Blog | Building Code-First AI Coding Agents",
   description:
-    "A perfect portfolio website template that showcases your skills, minimal and smooth microinteractions, perfect for developers and designers.",
+    "Deep dives on CodeModo, Continue.dev, MCP, and building reliable AI coding agents that execute real TypeScript with 75–98% fewer tokens.",
 };
 const truncate = (str: string, length: number) => {
   return str.length > length ? str.substring(0, length) + "..." : str;
@@ -25,11 +25,12 @@ export default async function BlogsPage() {
     <div>
       <DivideX />
       <Container className="border-divide flex flex-col items-center border-x pt-10 md:pt-20 md:pb-10">
-        <Badge text=" All blogs" />
-        <Heading>Writing for the World</Heading>
+        <Badge text="CodeModo Blog" />
+        <Heading>Writing for Code-First Agents</Heading>
         <SubHeading className="mx-auto mt-2 max-w-sm px-4">
-          At Notus, we educate and empower developers to build better software
-          solutions for the world.
+          Learn how to build AI coding agents that execute real TypeScript in
+          secure sandboxes, plug into MCP servers, and ship serious workflows
+          with a fraction of the tokens.
         </SubHeading>
         <div className="border-divide divide-divide mt-10 flex w-full flex-col divide-y border-y">
           <GridLayout blogs={allBlogs.slice(0, 3)} />
